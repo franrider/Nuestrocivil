@@ -3,7 +3,7 @@ html {
 }
 
 .photo{
-    max-width: 1280;
+    max-width: 100vw;
 }
 
 button,
