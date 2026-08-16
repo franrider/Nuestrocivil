@@ -25,3 +25,121 @@ button,
     color: white;
     border-color: var(--olive);
 }
+
+/* ========================================
+   COLORES
+======================================== */
+
+.color-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px 18px;
+}
+
+.color-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  font-size: 13px;
+  line-height: 1.45;
+  letter-spacing: .02em;
+}
+
+.color-circle {
+ margin:0 auto;
+
+  width: 35px;
+  height: 35px;
+
+  margin-bottom: 10px;
+
+  border-radius: 50%;
+}
+
+
+/* Mujeres */
+
+.pink {
+  background: #e83c82;
+}
+
+.lilac {
+  background: #b79bc9;
+}
+
+.lavender {
+  background: #9663aa;
+}
+
+.steel-blue {
+  background: #789bc0;
+}
+
+.emerald {
+  background: #087b72;
+}
+
+.sage {
+  background: #9bb186;
+}
+
+.turquoise {
+  background: #269bab;
+}
+
+.coral {
+  background: #ed705d;
+}
+
+.mustard {
+  background: #e9a00b;
+}
+
+.terracotta {
+  background: #ca5b35;
+}
+
+.dark-fuchsia {
+  background: #ae2368;
+}
+
+.sky-blue {
+  background: #62a3db;
+}
+
+
+/* Hombres */
+
+.navy {
+  background: #153f67;
+}
+
+.petrol {
+  background: #226b79;
+}
+
+.graphite {
+  background: #666a6b;
+}
+
+.olive {
+  background: #687b4b;
+}
+
+.chocolate {
+  background: #8c5115;
+}
+
+.toasted {
+  background: #cfa477;
+}
+
+.rust {
+  background: #c44b20;
+}
+
+.burgundy {
+  background: #70291f;
+}
