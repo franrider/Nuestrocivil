@@ -1,0 +1,27 @@
+html {
+    scroll-behavior: smooth!important;
+}
+
+.photo{
+    max-width: 100%;
+}
+
+button,
+.button {
+    border: 1px solid var(--ink);
+    background: transparent;
+    color: var(--ink);
+    padding: 12px 20px;
+    border-radius: 999px;
+    cursor: pointer;
+    text-decoration: none;
+    font: inherit;
+    display: inline-block;
+    margin: 25px;
+}
+
+.primary {
+    background: var(--olive);
+    color: white;
+    border-color: var(--olive);
+}
